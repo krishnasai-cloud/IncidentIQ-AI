@@ -203,7 +203,7 @@ http://127.0.0.1:8501
 
 ## 📌 Current Status
 
-Working hackathon prototype.
+Working  prototype.
 
 Real Groq reasoning and Hindsight Retain, Recall and Reflect operations have been demonstrated using simulated infrastructure incidents.
 
@@ -220,7 +220,7 @@ Incident closure and post-mortem workflows require additional end-to-end validat
 - Multi-agent incident collaboration.
 - Production-grade access control.
 
-## 🏆 Hackathon
+##
 
 Developed for the AI Agents That Learn Using Hindsight Hackathon.
 
