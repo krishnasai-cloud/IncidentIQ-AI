@@ -226,6 +226,27 @@ Developed for the AI Agents That Learn Using Hindsight Hackathon.
 
 Built using Hindsight Cloud, Groq and Band AI.
 
+## Band AI development
+
+IncidentIQ AI was built with assistance from the Band AI Desktop Developer agent running Codex. The development conversation records implementation of the SQLite storage, incident dashboard, recovery approval workflow, outcome journal, and Hindsight and Groq request code.
+
+At the time of capture, the Band dashboard reported 84 messages, 24 tool calls, and zero reported errors. The Developer agent reported passing local unit tests. Live cloud integration was tested separately after API configuration.
+
+### Developer agent
+![Band AI Developer agent](screenshots/b1.webp)
+
+### Development analytics
+![Band AI usage metrics](screenshots/b3.webp)
+
+### Implementation discussion
+![Band AI development discussion](screenshots/b4.webp)
+
+### Local implementation and testing report
+![Band AI completion report](screenshots/b5.webp)
+
+### Runtime capacity
+![Codex runtime metrics](screenshots/b2.webp)
+
 ## 👨‍💻 Developer
 
 **Krishnasai Allu**
