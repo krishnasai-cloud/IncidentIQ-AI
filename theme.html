@@ -1,0 +1,26 @@
+<style>
+.stApp{background:radial-gradient(ellipse at 63% 0,#14285480,transparent 48%),linear-gradient(145deg,#070B14,#030914);color:#ecf5ff}
+header[data-testid=stHeader]{background:transparent} [data-testid=stToolbar]{display:none}
+.block-container{max-width:1850px;padding:3rem 2vw}
+[data-testid=stSidebar]{background:radial-gradient(circle at 40% 96%,#13458380,transparent 28%),#040e20;border-right:1px solid #193554}
+[data-testid=stSidebar] label{padding:10px 15px;border:1px solid transparent;border-radius:10px;transition:.24s;width:100%}
+[data-testid=stSidebar] label>div:first-child{display:none}
+[data-testid=stSidebar] label:has(input:checked),[data-testid=stSidebar] label:hover{background:linear-gradient(120deg,#005fa7,#112449);border-color:#00D4FF;box-shadow:inset 0 0 16px #00d4ff55}
+.hero,.flow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero{background:repeating-radial-gradient(ellipse 240px 35px at 43% 125%,#6366F144 1px,transparent 3px,transparent 7px);padding-bottom:14px}
+.hero>div:first-child{flex:1;min-width:250px}.hero b{font-size:clamp(24px,2.3vw,40px);letter-spacing:-1px}
+.hero span,.hero small,.lit,.stCode code{color:#00D4FF}.hero i{display:block;margin-top:9px;color:#d8dcff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:12px}
+.chip,.kpis>div,[data-testid=stVerticalBlockBorderWrapper],[data-testid=stVerticalBlock][data-border=true],div[data-testid=stForm]{
+background:linear-gradient(145deg,#0f2039db,#070e1bdd);border:1px solid #20466a;border-radius:16px;backdrop-filter:blur(12px);transition:.25s}
+.chip,.kpis>div{padding:14px;font-size:13px;font-weight:550}
+.kpis>div{border-color:color-mix(in srgb,var(--tone) 45%,#0F172A);box-shadow:inset 0 -12px 26px color-mix(in srgb,var(--tone) 10%,transparent)}
+.kpis b,.flow b{display:block;font-size:26px;color:var(--tone);text-shadow:0 0 13px currentColor}
+.kpis strong{display:block;font-size:26px}.kpis>div:hover,.stButton button:hover{transform:translateY(-3px);box-shadow:0 0 18px #00d4ff38}
+.flow{font-size:12px;justify-content:space-evenly;text-align:center}.flow div{width:76px}.idle{color:#8296b3}
+.lit b{animation:pulse 2s infinite alternate}
+@keyframes pulse{to{filter:drop-shadow(0 0 8px #00D4FF)}}
+.stButton button{border-radius:10px;transition:.2s;background:linear-gradient(110deg,#12355b,#26225b);color:white;border:1px solid #326694}
+@media(max-width:700px){.chip{padding:7px;font-size:11px}.block-container{padding:4rem 14px}.kpis{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.lit b{animation:none}}
+</style>
